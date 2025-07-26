@@ -1,0 +1,1 @@
+<!-- upload-handler.php placeholder -->
