@@ -85,7 +85,7 @@
             </div>
         </div>
         <div class="text-center more-button">
-            <a href="#" class="btn btn-info text-white px-4">More...</a>
+            <a href="#" class="btn btn-primarytext-white px-4">More...</a>
         </div>
     </div>
     <!-- Program Section -->
@@ -135,7 +135,7 @@
                 </div>
 
                 <div class="text-center">
-                    <a href="./departments.php" class="btn btn-info text-white px-4">View All</a>
+                    <a href="./departments.php" class="btn btn-primary text-white px-4">View All</a>
                 </div>
     </section>
 
