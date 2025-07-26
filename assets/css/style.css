@@ -494,8 +494,8 @@ a:focus {
 /*banner hero*/
 .end-hero {
   background: linear-gradient(
-      rgba(48, 47, 114, 0.686),
-      rgba(48, 47, 114, 0.686)
+      rgba(48, 47, 114, 0.786),
+      rgba(48, 47, 114, 0.786)
     ),
     url("../img/img3.jpg") center/cover no-repeat;
   background-attachment: fixed;
