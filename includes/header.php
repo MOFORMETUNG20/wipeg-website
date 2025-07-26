@@ -1,7 +1,7 @@
 <!-- header.php placeholder -->
 <div class="header sticky-top">
     <!-- Top Contact Bar -->
-    <div class="top-bar py-2 d-none d-md-block">
+    <div class="top-bar py-2  d-md-block">
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-md-8">

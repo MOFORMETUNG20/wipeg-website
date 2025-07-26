@@ -5,7 +5,7 @@
             <div class="col-lg-3 col-md-6">
                 <h5 class="fw-semibold mb-3">Copyright</h5>
                 <p class="small">
-                    © 2024 WIPEG GAROUA. All rights reserved. Wisdom Institute of
+                    © 2025 WIPEG GAROUA. All rights reserved. Wisdom Institute of
                     Professionalism, Excellence, Leadership and Growth.
                 </p>
             </div>

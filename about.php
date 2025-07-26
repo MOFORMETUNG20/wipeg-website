@@ -20,8 +20,8 @@
     include_once("././includes/header.php");
     include_once("././includes/navbar.php");
     ?>
-    <div class="hero-section pt-5 fw-bold text-white text-center">
-        <div class="container pt-5">
+    <div class="hero-section fw-bold text-white text-center">
+        <div class="container py-5">
             <h1 class="display-4">ABOUT WIPEG</h1>
         </div>
     </div>

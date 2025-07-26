@@ -11,7 +11,7 @@
         </button>
 
         <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ms-5 text-center me-auto">
+            <ul class="navbar-nav ms-5 text-start me-auto">
                 <li class="nav-item">
                     <a class="nav-link active" href="./index.php">Home</a>
                 </li>

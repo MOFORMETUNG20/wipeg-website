@@ -22,8 +22,8 @@
                 <p class="lead">We'd love to hear from you. Get in touch with WIPEG GAROUA today.</p>
             </div>
         </div> <!-- Contact Form & Info -->
-        <section class="end-hero py-5">
-            <div class="container">
+        <section class="container-flex end-hero py-5">
+            <div class="container p-4">
                 <div class="row g-5">
                     <!-- Contact Info -->
                     <div class="col-md-5">

@@ -56,7 +56,11 @@ html {
     url("../img/programs/card.jpg") center/cover no-repeat;
   background-attachment: fixed;
 }
-
+.hero-section h2 {
+  padding-top: 15px;
+  font-size: 50px !important;
+  font-weight: bold !important;
+}
 .hero-overlay {
   background: rgba(22, 24, 133, 0.2);
   backdrop-filter: blur(1px);
