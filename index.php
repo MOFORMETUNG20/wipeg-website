@@ -25,7 +25,7 @@
     include_once("././includes/navbar.php");
     ?>
     <section id="home"
-        class="hero-section mt-0 position-relative d-flex align-items-center justify-content-center text-white text-center">
+        class="index-hero-section mt-0 position-relative d-flex align-items-center justify-content-center text-white text-center">
         <div class="hero-overlay position-absolute top-0 start-0 w-100 h-100"></div>
         <div class="container position-relative z-1">
             <div class="row justify-content-center">

@@ -38,8 +38,17 @@ html {
 }
 
 /* Hero Section */
-.hero-section {
+.index-hero-section {
   min-height: 90vh;
+  background: linear-gradient(
+      rgba(48, 47, 114, 0.686),
+      rgba(48, 47, 114, 0.686)
+    ),
+    url("../img/programs/card.jpg") center/cover no-repeat;
+  background-attachment: fixed;
+}
+.hero-section {
+  min-height: 50vh;
   background: linear-gradient(
       rgba(48, 47, 114, 0.686),
       rgba(48, 47, 114, 0.686)
