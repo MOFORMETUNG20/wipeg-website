@@ -33,7 +33,7 @@
                     <div class="hero-content p-4 p-md-5">
                         <h1 class="display-3 mb-4 fw-bold">WIPEG GAROUA</h1>
                         <p class="lead mb-4">
-                            WISDOM INSTITUTE FOR PROFESSIONALISM, EXCELLENCE AND GROWTH
+                            WISDOM INSTITUTE FOR PROFESSIONALISM AND EXCELLENT GROWTH
                             GAROUA
                         </p>
                         <p class="mb-4 text-white">
