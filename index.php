@@ -89,6 +89,34 @@
             <a href="#" class="btn btn-primary text-white px-4">More...</a>
         </div>
     </div>
+    <section id="stats" class="end-hero  container-flex p-4">
+        <div class="row g-4">
+            <div class="col-md-3 text-center">
+                <span>
+                    <h3>XXX</h3>
+                    <p class="lead">Graduated</p>
+                </span>
+            </div>
+            <div class="col-md-3 text-center">
+                <span>
+                    <h3>XX</h3>
+                    <p class="lead ">Programs</p>
+                </span>
+            </div>
+            <div class="col-md-3 text-center">
+                <span>
+                    <h3>XX</h3>
+                    <p class="lead">Active students</p>
+                </span>
+            </div>
+            <div class="col-md-3 text-center">
+                <span>
+                    <h3>X</h3>
+                    <p class="lead">Years of Experience</p>
+                </span>
+            </div>
+        </div>
+    </section>
     <!-- Program Section -->
     <section id="departments" class="container-fluid m-2 bg-white p-2">
         <div class="container py-5">
@@ -231,7 +259,7 @@
             </div>
 
             <div class="text-center">
-                <a href="#" class="btn btn-primary">More...</a>
+                <a href="./news.php" class="btn btn-primary">More...</a>
             </div>
         </div>
     </section>
