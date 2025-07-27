@@ -13,6 +13,7 @@
     <?php
     include_once("././includes/header.php");
     include_once("././includes/navbar.php");
+    include '././includes/back-to-top.html';
     ?>
     <div class="main-content">
         <!-- Hero Section -->
@@ -45,7 +46,6 @@
                                 <a href="#" target="_blank" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
                                 <a href="#" target="_blank" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
                                 <a href="#" target="_blank" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
-                                <a href="#" target="_blank" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
                                 <a href="#" target="_blank" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
                             </div>
                         </div>
@@ -90,6 +90,7 @@
     include_once("././includes/footer.php");
 
     ?>
+    <script src="./assets/js/script.js"></script>
     <script src="./assets/bootstrap-5.3.5-dist/js/bootstrap.bundle.min.js"></script>
 </body>
 

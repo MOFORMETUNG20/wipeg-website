@@ -14,6 +14,7 @@
     <?php
     include_once("././includes/header.php");
     include_once("././includes/navbar.php");
+    include '././includes/back-to-top.html';
     ?>
     <div class="hero-section">
         <div class="container-flex  main-content mt-5 p-4 rounded mb-5" style="background-color:rgb(12, 52, 112)">

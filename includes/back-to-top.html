@@ -1,0 +1,19 @@
+<!-- back-to-top.html -->
+<button id="backToTopBtn" class="btn btn-warning position-fixed"
+    style="bottom: 40px; right: 30px; display: none; z-index: 999;">
+    ↑
+</button>
+<script>
+    const backToTopBtn = document.getElementById("backToTopBtn");
+    window.onscroll = function () {
+        const halfway = document.body.scrollHeight / 2;
+        if (document.documentElement.scrollTop > halfway || document.body.scrollTop > halfway) {
+            backToTopBtn.style.display = "block";
+        } else {
+            backToTopBtn.style.display = "none";
+        }
+    };
+    backToTopBtn.addEventListener("click", function () {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+</script>

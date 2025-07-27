@@ -25,6 +25,7 @@
   <?php
   include_once("././includes/header.php");
   include_once("././includes/navbar.php");
+  include '././includes/back-to-top.html';
   ?>
   <div class="main-content">
     <header class="hero-section text-white text-center py-5">
@@ -246,13 +247,14 @@
         </div>
       </div>
     </section>
-    <?php
-    include_once("././includes/banner.php");
-    include_once("././includes/footer.php");
-    ?>
+
   </div>
+  <?php
+  include_once("././includes/banner.php");
+  include_once("././includes/footer.php");
+  ?>
+  <script src="./assets/js/script.js"></script>
+  <script src="./assets/bootstrap-5.3.5-dist/js/bootstrap.bundle.min.js"></script>
 </body>
-<script src="./assets/js/script.js"></script>
-<script src="./assets/bootstrap-5.3.5-dist/js/bootstrap.bundle.min.js"></script>
 
 </html>

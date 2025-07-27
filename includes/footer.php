@@ -5,8 +5,8 @@
             <div class="col-lg-3 col-md-6">
                 <h5 class="fw-semibold mb-3">Copyright</h5>
                 <p class="small">
-                    © 2025 WIPEG GAROUA. All rights reserved. Wisdom Institute of
-                    Professionalism, Excellence, Leadership and Growth.
+                    © 2025 WIPEG GAROUA. All rights reserved. Wisdom Institute for
+                    Professionalism and Excellent Growth.
                 </p>
             </div>
 
@@ -43,7 +43,7 @@
             </div>
 
             <div class="col-lg-3 col-md-6">
-                <h5 class="fw-semibold mb-3">SiteMap</h5>
+                <h5 class="fw-semibold mb-3">Quick Links</h5>
                 <div class="small">
                     <p class="mb-1">
                         <a href="./index.php" class="text-decoration-none"><i class="bi bi-home"></i>Home</a>
@@ -52,10 +52,13 @@
                         <a href="./about.php" class="text-decoration-none">About</a>
                     </p>
                     <p class="mb-1">
-                        <a href="./departments.php" class="text-decoration-none">Departments</a>
+                        <a href="./departments.php" class="text-decoration-none">Programs</a>
                     </p>
                     <p class="mb-1">
                         <a href="./gallery.php" class="text-decoration-none">Gallery</a>
+                    </p>
+                    <p class="mb-1">
+                        <a href="./news.php" class="text-decoration-none">News</a>
                     </p>
                     <p class="mb-1">
                         <a href="./contact.php" class="text-decoration-none">Contact</a>

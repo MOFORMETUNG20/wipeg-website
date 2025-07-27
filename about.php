@@ -19,6 +19,7 @@
     <?php
     include_once("././includes/header.php");
     include_once("././includes/navbar.php");
+    include '././includes/back-to-top.html';
     ?>
     <div class="hero-section fw-bold text-white text-center">
         <div class="container py-5">

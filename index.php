@@ -23,6 +23,7 @@
     <?php
     include_once("././includes/header.php");
     include_once("././includes/navbar.php");
+    include '././includes/back-to-top.html';
     ?>
     <section id="home"
         class="index-hero-section mt-0 position-relative d-flex align-items-center justify-content-center text-white text-center">

@@ -17,6 +17,7 @@
 <?php
 include_once("././includes/header.php");
 include_once("././includes/navbar.php");
+include '././includes/back-to-top.html';
 ?>
 
 <body>
