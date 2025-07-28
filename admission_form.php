@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8" />
     <meta name="VIEWport" content="width=device-width, initial-scale=1.0" />
-    <title>Admission Form</title>
+    <title>Admission Form - WIPEG GAROUA</title>
     <link href="./assets/bootstrap-5.3.5-dist/css/bootstrap.min.css" rel="stylesheet" />
     <link rel="stylesheet" href="./assets/bootstrap-icons-1.11.3/font/bootstrap-icons.css" />
     <link rel="stylesheet" href="./assets/css/style.css">
@@ -17,7 +17,8 @@
     include '././includes/back-to-top.html';
     ?>
     <div class="hero-section">
-        <div class="container-flex  main-content mt-5 p-4 rounded mb-5" style="background-color:rgb(12, 52, 112)">
+        <div class="hero-section container-flex  main-content m-5 p-4 rounded m-5"
+            style="background-color:rgb(12, 52, 112)">
             <h2 class="text-center mb-4 fw-bold" style="color:rgb(209, 179, 10)">
                 ADMISSION FORM
             </h2>

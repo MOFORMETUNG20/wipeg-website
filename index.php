@@ -136,19 +136,84 @@
                         <h5 class="card-header">Business Management</h5>
                         <p>Understand strategic planning, marketing, finance, and leadership in today’s competitive
                             business environment.</p>
-                        <a href="business-management.html" class="btn btn-primary read-more-btn">learn More</a>
+                        <button type="button" class="btn btn-primary read-more-btn" data-bs-toggle="modal"
+                            data-bs-target="#modalcard1">learn
+                            More</button>
+                    </div>
+                </div>
+                <!-- modalcard1 content -->
+                <div class="modal fade" id="modalcard1" tabindex="-1" data-bs-backdrop="static" data-bs-keyboard="false"
+                    aria-labelledby="mymodallabel" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered">
+                        <div class="modal-content">
+                            <!-- modal header -->
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="mymodallabel">Business Management</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="close"></button>
+                            </div>
+                            <!-- modal body -->
+                            <div class="modal-body">
+                                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Id facere qui,
+                                praesentium, aliquid ducimus unde soluta sapiente laudantium dolor doloribus
+                                voluptas earum delectus minus labore quisquam tempora voluptate mollitia. Tempora?
+                                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aliquam, ullam distinctio
+                                architecto doloremque quod assumenda nemo est exercitationem maiores omnis quia?
+                                Nesciunt autem ullam error modi mollitia, delectus cupiditate sunt?
+                                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolores tenetur placeat
+                                hic repudiandae facilis ducimus ut iusto laudantium perferendis perspiciatis, vel
+                                aut est assumenda dolorem asperiores quia nobis vitae reiciendis.
+                            </div>
+                            <!-- modal footer -->
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">close</button>
+                            </div>
+
+                        </div>
                     </div>
                 </div>
                 <!-- Program Card2 -->
-
                 <div class="card col-md-4 border">
                     <div class="card-body p-4 program-card h-100 text-center">
                         <img src="./assets/img/programs/card.jpg" alt="Business Management" class="img-fluid my-3"
                             style="max-height: 180px;" />
-                        <h5 class="card-header">Business Management</h5>
+                        <h5 class="card-header">Business Management 2</h5>
                         <p>Understand strategic planning, marketing, finance, and leadership in today’s competitive
                             business environment.</p>
-                        <a href="business-management.html" class="btn btn-primary read-more-btn">learn More</a>
+                        <button type="button" class="btn btn-primary read-more-btn" data-bs-toggle="modal"
+                            data-bs-target="#modalcard2">learn
+                            More</button>
+                    </div>
+                </div>
+                <!-- modalcard2 content -->
+                <div class="modal fade" id="modalcard2" tabindex="-1" data-bs-backdrop="static" data-bs-keyboard="false"
+                    aria-labelledby="mymodallabel" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered">
+                        <div class="modal-content">
+                            <!-- modal header -->
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="mymodallabel">Business Management 2</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="close"></button>
+                            </div>
+                            <!-- modal body -->
+                            <div class="modal-body">
+                                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Id facere qui,
+                                praesentium, aliquid ducimus unde soluta sapiente laudantium dolor doloribus
+                                voluptas earum delectus minus labore quisquam tempora voluptate mollitia. Tempora?
+                                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aliquam, ullam distinctio
+                                architecto doloremque quod assumenda nemo est exercitationem maiores omnis quia?
+                                Nesciunt autem ullam error modi mollitia, delectus cupiditate sunt?
+                                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolores tenetur placeat
+                                hic repudiandae facilis ducimus ut iusto laudantium perferendis perspiciatis, vel
+                                aut est assumenda dolorem asperiores quia nobis vitae reiciendis.
+                            </div>
+                            <!-- modal footer -->
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">close</button>
+                            </div>
+
+                        </div>
                     </div>
                 </div>
                 <!-- Program Card3 -->
@@ -159,10 +224,42 @@
                         <h5 class="card-header">Business Management</h5>
                         <p>Understand strategic planning, marketing, finance, and leadership in today’s competitive
                             business environment.</p>
-                        <a href="business-management.html" class="btn btn-primary read-more-btn">learn More</a>
+                        <button type="button" class="btn btn-primary read-more-btn" data-bs-toggle="modal"
+                            data-bs-target="#modalcard3">learn
+                            More</button>
                     </div>
                 </div>
+                <!-- modalcard3 content -->
+                <div class="modal fade" id="modalcard3" tabindex="-1" data-bs-backdrop="static" data-bs-keyboard="false"
+                    aria-labelledby="mymodallabel" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered">
+                        <div class="modal-content">
+                            <!-- modal header -->
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="mymodallabel">Business Management 3</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="close"></button>
+                            </div>
+                            <!-- modal body -->
+                            <div class="modal-body">
+                                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Id facere qui,
+                                praesentium, aliquid ducimus unde soluta sapiente laudantium dolor doloribus
+                                voluptas earum delectus minus labore quisquam tempora voluptate mollitia. Tempora?
+                                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aliquam, ullam distinctio
+                                architecto doloremque quod assumenda nemo est exercitationem maiores omnis quia?
+                                Nesciunt autem ullam error modi mollitia, delectus cupiditate sunt?
+                                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolores tenetur placeat
+                                hic repudiandae facilis ducimus ut iusto laudantium perferendis perspiciatis, vel
+                                aut est assumenda dolorem asperiores quia nobis vitae reiciendis.
+                            </div>
+                            <!-- modal footer -->
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">close</button>
+                            </div>
 
+                        </div>
+                    </div>
+                </div>
                 <div class="text-center">
                     <a href="./departments.php" class="btn btn-primary text-white px-4">View All</a>
                 </div>

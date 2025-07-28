@@ -5,7 +5,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us</title>
+    <title>About Us - WIPEG GAROUA </title>
     <!-- Bootstrap CSS -->
     <link href="./assets/bootstrap-5.3.5-dist/css/bootstrap.min.css" rel="stylesheet" />
     <!-- Font Awesome for icons -->
@@ -51,68 +51,68 @@
                 necessitatibus a?
             </p>
         </div>
-        <section class="my-5">
-            <div class="container-flex">
-                <div id="cardCarousel" class="carousel slide" data-bs-ride="carousel">
-                    <div class="carousel-inner">
+        <section class="hero-carousel container-flex my-3 p-2">
+            <div id="carouselcard" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
                         <div class="row">
-                            <div class="carousel-item active">
-                                <div class="col-12 col-sm-6 col-lg-4 mb-3">
-                                    <div class="card h-100">
-                                        <img src="./assets/img/img1.jpg" class="img-fluid d-block w-100" alt="...">
-                                    </div>
+                            <div class="col-12 col-sm-6 col-md-4">
+                                <div class="card">
+                                    <img src="./assets/img/img1.jpg" class="card-img-top" alt="Image 1">
                                 </div>
                             </div>
-                            <div class="carousel-item">
-                                <div class="col-12 col-sm-6 col-md-4 mb-3">
-                                    <div class="card h-100">
-                                        <img src="./assets/img/img2.jpg" class="img-fluid d-block w-100" alt="...">
-                                    </div>
+                            <div class="col-12 col-sm-6 col-md-4 d-none d-sm-block">
+                                <div class="card">
+                                    <img src="./assets/img/img2.jpg" class="card-img-top" alt="Image 2">
                                 </div>
                             </div>
-                            <div class="carousel-item">
-                                <div class="col-12 col-sm-6 col-lg-4 mb-3">
-                                    <div class="card h-100">
-                                        <img src="./assets/img/img3.jpg" class="img-fluid d-block w-100" alt="...">
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="carousel-item">
-                                <div class="col-12 col-sm-6 col-lg-4 mb-3">
-                                    <div class="card h-100">
-                                        <img src="./assets/img/img1.jpg" class="img-fluid d-block w-100" alt="...">
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="carousel-item">
-                                <div class="col-12 col-sm-6 col-lg-4 mb-3">
-                                    <div class="card h-100">
-                                        <img src="./assets/img/img2.jpg" class="img-fluid d-block w-100" alt="...">
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="carousel-item">
-                                <div class="col-12 col-sm-6 col-lg-4">
-                                    <div class="card h-100">
-                                        <img src="./assets/img/img3.jpg" class="img-fluid d-block w-100" alt="...">
-                                    </div>
+                            <div class="col-12 col-md-4 d-none d-md-block">
+                                <div class="card">
+                                    <img src="./assets/img/img3.jpg" class="card-img-top" alt="Image 3">
                                 </div>
                             </div>
                         </div>
-
                     </div>
-                    <!-- Carousel Controls -->
-                    <button class="carousel-control-prev" type="button" data-bs-target="#cardCarousel"
-                        data-bs-slide="prev">
-                        <span class="carousel-control-prev-icon"></span>
-                        <span class="visually-hidden">Previous</span>
-                    </button>
-                    <button class="carousel-control-next" type="button" data-bs-target="#cardCarousel"
-                        data-bs-slide="next">
-                        <span class="carousel-control-next-icon"></span>
-                        <span class="visually-hidden">Next</span>
-                    </button>
+
+                    <div class="carousel-item">
+                        <div class="row">
+                            <div class="col-12 col-sm-6 col-md-4">
+                                <div class="card">
+                                    <img src="./assets/img/img2.jpg" class="card-img-top" alt="Image 4">
+                                </div>
+                            </div>
+                            <div class="col-12 col-sm-6 col-md-4 d-none d-sm-block">
+                                <div class="card">
+                                    <img src="./assets/img/img1.jpg" class="card-img-top" alt="Image 5">
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4 d-none d-md-block">
+                                <div class="card">
+                                    <img src="./assets/img/img3.jpg" class="card-img-top" alt="Image 6">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="row">
+                            <div class="col-12 col-sm-6 col-md-4">
+                                <div class="card">
+                                    <img src="./assets/img/img1.jpg" class="card-img-top" alt="Image 7">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
                 </div>
+
+                <!-- Controls -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselcard" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselcard" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
             </div>
         </section>
         <div class="row border mt-4 p-2 bg-white">
@@ -150,7 +150,6 @@
             <a class="link" href="http://"><i class="bi bi-whatsapp text-white"></i></a>
         </div>
     </div>
-
     <?php
     include_once("././includes/banner.php");
     include_once("././includes/footer.php");

@@ -418,7 +418,7 @@ a:focus {
 .contact-hero {
   background: linear-gradient(to right, #1e3c72, #2a5298);
   color: white;
-  padding: 80px 0;
+  padding-top: 80px;
   text-align: center;
 }
 
@@ -539,4 +539,12 @@ a:focus {
 .card img {
   height: 200px;
   object-fit: cover;
+}
+.hero-carousel {
+  background: linear-gradient(
+      rgba(48, 47, 114, 0.886),
+      rgba(48, 47, 114, 0.886)
+    ),
+    url("../img/img3.jpg") center/cover no-repeat;
+  background-attachment: fixed;
 }
