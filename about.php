@@ -10,6 +10,8 @@
     <link href="./assets/bootstrap-5.3.5-dist/css/bootstrap.min.css" rel="stylesheet" />
     <!-- Font Awesome for icons -->
     <link rel="stylesheet" href="./assets/bootstrap-icons-1.11.3/font/bootstrap-icons.css" />
+    <!--lightbox-->
+    <link rel="stylesheet" href="./assets/bootstrap-5.3.5-dist/css/lightbox.css">
     <!-- Custom CSS -->
     <link rel="stylesheet" href="./assets/css/style.css" />
 </head>
@@ -49,9 +51,70 @@
                 necessitatibus a?
             </p>
         </div>
-        <div class="row">
+        <section class="my-5">
+            <div class="container-flex">
+                <div id="cardCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="row">
+                            <div class="carousel-item active">
+                                <div class="col-12 col-sm-6 col-lg-4 mb-3">
+                                    <div class="card h-100">
+                                        <img src="./assets/img/img1.jpg" class="img-fluid d-block w-100" alt="...">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="col-12 col-sm-6 col-md-4 mb-3">
+                                    <div class="card h-100">
+                                        <img src="./assets/img/img2.jpg" class="img-fluid d-block w-100" alt="...">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="col-12 col-sm-6 col-lg-4 mb-3">
+                                    <div class="card h-100">
+                                        <img src="./assets/img/img3.jpg" class="img-fluid d-block w-100" alt="...">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="col-12 col-sm-6 col-lg-4 mb-3">
+                                    <div class="card h-100">
+                                        <img src="./assets/img/img1.jpg" class="img-fluid d-block w-100" alt="...">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="col-12 col-sm-6 col-lg-4 mb-3">
+                                    <div class="card h-100">
+                                        <img src="./assets/img/img2.jpg" class="img-fluid d-block w-100" alt="...">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="col-12 col-sm-6 col-lg-4">
+                                    <div class="card h-100">
+                                        <img src="./assets/img/img3.jpg" class="img-fluid d-block w-100" alt="...">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
 
-        </div>
+                    </div>
+                    <!-- Carousel Controls -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#cardCarousel"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#cardCarousel"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </section>
         <div class="row border mt-4 p-2 bg-white">
             <div class="col-md-6 w-50 h-100">
                 <img src="./assets/img/wipeg_logo.jpg" alt="">
@@ -60,13 +123,16 @@
                 <h1 class="card-header text-blue text-center">About Dr. XXXXXXXX </h1>
                 <p>
                     Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum debitis repellat soluta aut
-                    consequatur expedita sint illo consectetur necessitatibus, facere ut vitae. Rem atque dolore,
+                    consequatur expedita sint illo consectetur necessitatibus, facere ut vitae. Rem atque
+                    dolore,
                     assumenda dolores numquam itaque consectetur!
                     Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita vitae, ad ab ipsa corrupti
                     repudiandae maxime fugit deserunt velit libero eligendi sapiente possimus labore ratione
                     consequuntur! Atque tempora impedit nam!
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto voluptas tenetur molestiae
-                    dolore dignissimos cum quaerat tempore, harum enim fuga quibusdam quam aliquam fugit. Provident quas
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto voluptas tenetur
+                    molestiae
+                    dolore dignissimos cum quaerat tempore, harum enim fuga quibusdam quam aliquam fugit.
+                    Provident quas
                     optio necessitatibus pariatur aut!
                 </p>
             </div>
@@ -91,6 +157,7 @@
 
     ?>
     <script src="./assets/bootstrap-5.3.5-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/bootstrap-5.3.5-dist/js/lightbox.js"></script>
 </body>
 
 </html>
