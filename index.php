@@ -86,7 +86,7 @@
             </div>
         </div>
         <div class="text-center more-button">
-            <a href="#" class="btn btn-primary text-white px-4">More...</a>
+            <a href="./about.php" class="btn btn-primary text-white px-4">More...</a>
         </div>
     </div>
     <section id="stats" class="end-hero  container-flex p-4">

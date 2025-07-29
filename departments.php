@@ -65,27 +65,6 @@
           <!-- Department 2 -->
           <div class="col">
             <div class="card dept-card h-100">
-              <img src="./assets/img/wipeg_logo.jpg" class="card-img-top" alt="Business Management" />
-              <div class="card-body">
-                <h5 class="card-title">Business Management</h5>
-                <p class="card-text">
-                  Understand strategic planning, marketing, finance, and
-                  leadership in today’s competitive business environment.
-                  <span class="read-more">
-                    The department emphasizes entrepreneurship, case studies,
-                    digital business tools, and internships that link theory to
-                    practice.</span>
-                </p>
-                <button class="btn btn-info p-2 text-white read-more-btn">
-                  Read More
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <!-- Department 3 -->
-          <div class="col">
-            <div class="card dept-card h-100">
               <img src="./assets/img/programs/card.jpg" class="card-img-top" alt="Health Sciences" />
               <div class="card-body">
                 <h5 class="card-title">Health Sciences</h5>
