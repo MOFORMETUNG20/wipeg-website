@@ -1,0 +1,83 @@
+<!-- departments.html placeholder -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Programs - WIPEG GAROUA</title>
+    <link href="../assets/bootstrap-5.3.5-dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="../assets/bootstrap-icons-1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+    <?php
+    include_once("././includes/header.php");
+    include_once("././includes/navbar.php");
+    include '././includes/back-to-top.html';
+    ?>
+    <div class="main-content">
+        <header class="hero-section text-white text-center py-5">
+            <div class="container">
+                <h1 class="display-4">COMPUTER ENGINEERING</h1>
+            </div>
+        </header>
+    </div>
+    <div class="p-5">
+        <h2 class="mb-2">OPTIONS</h2>
+        <!-- Nav tabs -->
+
+        <ul class="nav nav-tabs" id="myTab" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="tab1-tab" data-bs-toggle="tab" data-bs-target="#tab1" type="button"
+                    role="tab" aria-controls="tab1" aria-selected="true">
+                    SOFTWARE ENGINEERING
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="tab2-tab" data-bs-toggle="tab" data-bs-target="#tab2" type="button"
+                    role="tab" aria-controls="tab2" aria-selected="false">
+                    DATABASE MANAGEMENT
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="tab3-tab" data-bs-toggle="tab" data-bs-target="#tab3" type="button"
+                    role="tab" aria-controls="tab3" aria-selected="false">
+                    HARDWARE AND SOFTWARE MAINTENANCE
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="tab4-tab" data-bs-toggle="tab" data-bs-target="#tab4" type="button"
+                    role="tab" aria-controls="tab4" aria-selected="false">
+                    E-COMMERCE AND DIGITAL MARKETING
+                </button>
+            </li>
+        </ul>
+
+        <!-- Tab content -->
+        <div class="tab-content mt-3" id="myTabContent">
+
+            <div class="tab-pane fade show active" id="tab1" role="tabpanel" aria-labelledby="tab1-tab">
+                <p>This is the content of Tab One.</p>
+            </div>
+            <div class="tab-pane fade" id="tab2" role="tabpanel" aria-labelledby="tab2-tab">
+                <p>This is the content of Tab Two.</p>
+            </div>
+            <div class="tab-pane fade" id="tab3" role="tabpanel" aria-labelledby="tab3-tab">
+                <p>This is the content of Tab Three.</p>
+            </div>
+            <div class="tab-pane fade" id="tab4" role="tabpanel" aria-labelledby="tab4-tab">
+                <p>This is the content of Tab four.</p>
+            </div>
+        </div>
+    </div>
+    <?php
+    include_once("././includes/banner.php");
+    include_once("././includes/footer.php");
+    ?>
+    <script src="../assets/js/script.js"></script>
+    <script src="../assets/bootstrap-5.3.5-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

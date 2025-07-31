@@ -21,14 +21,10 @@
         include "./includes/sidebar.html";
         ?>
         <!-- Main Content -->
-        <main id="mainContent" class="main-content expanded p-4 w-100">
-            <!-- Navbar -->
-            <nav class="navbar navbar-light bg-white shadow-sm mb-4 mt-3 rounded">
-                <div class="container-fluid">
-                    <span class="navbar-brand mb-0 h5">Online Registration Dashboard</span>
-                </div>
-            </nav>
-
+        <main id="mainContent" class="main-content expanded p-2 w-100">
+            <?php
+            include "./includes/navbar.php";
+            ?>
             <!-- Cards Row -->
             <div class="row g-4 mb-4">
                 <div class="col-md-3">
@@ -36,7 +32,7 @@
                         <div class="card-body d-flex align-items-center">
                             <i class="bi bi-people card-icon text-primary"></i>
                             <div>
-                                <h6 class="card-title">Total Students</h6>
+                                <h6 class="card-title">Registered</h6>
                                 <h5 class="card-text">1,204</h5>
                             </div>
                         </div>
@@ -45,9 +41,9 @@
                 <div class="col-md-3">
                     <div class="card shadow-sm">
                         <div class="card-body d-flex align-items-center">
-                            <i class="bi bi-journal-text card-icon text-success"></i>
+                            <i class="bi bi-clock card-icon text-success"></i>
                             <div>
-                                <h6 class="card-title">Registrations</h6>
+                                <h6 class="card-title">Pending Registrations</h6>
                                 <h5 class="card-text">980</h5>
                             </div>
                         </div>
@@ -58,7 +54,7 @@
                         <div class="card-body d-flex align-items-center">
                             <i class="bi bi-book card-icon text-warning"></i>
                             <div>
-                                <h6 class="card-title">Courses</h6>
+                                <h6 class="card-title">Programs</h6>
                                 <h5 class="card-text">35</h5>
                             </div>
                         </div>
